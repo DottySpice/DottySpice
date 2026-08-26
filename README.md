@@ -1,21 +1,46 @@
 # Hi 👋, I'm Maximiliano Sierra
 
-### Just doing what i like.
+### Software Developer & Web Architecture Enthusiast
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=DottySpice&label=Profile views&color=0e75b6&style=flat" alt="DottySpice" /> </p>
-
-- 🔭 I'm currently working on **Personal Project:  Chronicle**
-
-- 🌱 I'm currently learning **Flutter.**
-
-- 📄 Know about my experiences **[https://drive.google.com/file/d/1AjORek68EySq68833ljU1DLNvbcjEZp8/view?usp=drive_link](https://drive.google.com/file/d/1AjORek68EySq68833ljU1DLNvbcjEZp8/view?usp=drive_link)**
-
-<h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://github.com/DottySpice" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="DottySpice" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/maximiliano-sierra-249ab92ab" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="maximiliano-sierra-249ab92ab" height="30" width="40" /></a>
+  <a href="https://dottyspice.github.io/web-portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Portfolio-dottyspice.github.io-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" />
+  </a>
+  <a href="https://github.com/DottySpice/ChronicleApp/releases/tag/v0.1.0-Alpha" target="_blank">
+    <img src="https://img.shields.io/badge/Chronicle_App-Download_APK-10b981?style=for-the-badge&logo=android&logoColor=white" alt="Chronicle APK" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=DottySpice&label=Profile%20views&color=4f46e5&style=for-the-badge" alt="Profile views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/android" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=androidstudio" alt="android" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/bootstrap" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=bootstrap" alt="bootstrap" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/dart" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=dart" alt="dart" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flutter" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flutter" alt="flutter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/laravel" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=laravel" alt="laravel" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mariadb" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/oracle" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/php" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=php" alt="php" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tailwind" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" width="40" height="40"/> </a></p>
+---
 
+### 🚀 Highlights & Active Work
+
+- 🌐 **Web Portfolio:** [dottyspice.github.io/web-portfolio](https://dottyspice.github.io/web-portfolio/) — Built with modular semantic HTML & standalone Tailwind CSS.
+- 📱 **Featured Project:** [Chronicle App](https://github.com/DottySpice/ChronicleApp) — Task tracking & workflow hub (`v0.1.0-Alpha` APK available).
+- 🔭 **Current Focus:** Mobile application development & backend APIs.
+- 📄 **Resume / CV:** [View Google Drive Document](https://drive.google.com/file/d/1AjORek68EySq68833ljU1DLNvbcjEZp8/view?usp=drive_link)
+
+---
+
+### 🛠️ Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap,php,laravel,oracle,mysql,postgres,mongodb,flutter,dart,java,androidstudio,git,postman,vscode" alt="Tech Stack" />
+</p>
+
+---
+
+### 📬 Connect with me
+
+<p align="left">
+  <a href="https://linkedin.com/in/maximiliano-sierra-249ab92ab" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/DottySpice" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://dottyspice.github.io/web-portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Website-2563eb?style=for-the-badge&logo=safari&logoColor=white" alt="Website" />
+  </a>
+</p>
